@@ -17,36 +17,23 @@ I enjoy building real-world projects, learning new technologies, and improving m
 
 **Programming Languages**
 
-Python
-JavaScript
+Python | JavaScript
 
 **Frontend Development**
 
-HTML5
-CSS3
-React
+HTML5 | CSS3 | React
 
 **Backend Development**
 
-Flask
-Node.js
-Express.js
+Flask | Node.js | Express.js
 
 **Databases**
 
-MongoDB
-MySQL
-ChromaDB
+MongoDB | MySQL | ChromaDB
 
 **Generative AI and Development Tools**
 
-PyTorch
-Hugging Face
-LangChain
-Git
-GitHub
-VS Code
-Postman
+PyTorch | Hugging Face | LangChain | Git | GitHub | VS Code | Postman
 
 ---
 
