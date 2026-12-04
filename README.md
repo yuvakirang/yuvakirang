@@ -1,92 +1,140 @@
-# Hi, I'm Yuva Kiran 👋
+# Hi, I'm Yuva Kiran
 
-### Generative AI & Agentic AI Developer | Python | Full-Stack Development
+### Python Developer | Full-Stack Developer | Generative AI Enthusiast
 
-MCA Graduate passionate about building practical software applications and exploring the possibilities of Generative AI and Agentic AI.
+MCA graduate interested in developing practical software applications using Python, full-stack technologies, and Generative AI.
 
-I enjoy developing applications using Python and modern web technologies, solving real-world problems, and continuously learning emerging technologies.
+I enjoy building real-world projects, learning new technologies, and improving my development skills through hands-on experience.
 
-- 🎓 Master of Computer Applications (MCA)
-- 💻 Interested in Python Development and Full-Stack Engineering
-- 🤖 Exploring Generative AI, LLMs, and Agentic AI
-- 🧠 Interested in AI-powered applications and intelligent automation
-- 🚀 Focused on building practical, real-world projects
-
----
-
-## 🛠️ Technical Skills
-
-**Programming:** Python, JavaScript
-
-**Frontend:** HTML, CSS, React.js
-
-**Backend:** Flask, Node.js, Express.js
-
-**Databases:** MongoDB, MySQL
-
-**Generative AI:** Stable Diffusion XL, Prompt Engineering, Image-to-Image Generation
-
-**AI Development Tools:** PyTorch, Hugging Face Diffusers
-
-**Tools:** Git, GitHub, VS Code, Postman
-
-**Currently Learning:** Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), AI Agents, Agentic Workflows, and Tool Calling.
+- Master of Computer Applications (MCA)
+- Interested in Python Development and Full-Stack Engineering
+- Exploring Generative AI, Large Language Models, and AI-powered applications
+- Focused on practical application development and problem-solving
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
+
+**Programming Languages**
+
+Python
+JavaScript
+
+**Frontend Development**
+
+HTML5
+CSS3
+React
+
+**Backend Development**
+
+Flask
+Node.js
+Express.js
+
+**Databases**
+
+MongoDB
+MySQL
+ChromaDB
+
+**Generative AI and Development Tools**
+
+PyTorch
+Hugging Face
+LangChain
+Git
+GitHub
+VS Code
+Postman
+
+---
+
+## Featured Projects
 
 ### 1. DocuMind AI – AI-Powered Document Intelligence
 
-Developed an AI-powered PDF question-answering application using Retrieval-Augmented Generation (RAG).
+An AI-powered PDF question-answering application built using Retrieval-Augmented Generation (RAG).
 
+**Key Features**
 - Upload and process multiple PDF documents.
-- Generate semantic embeddings and store them in ChromaDB.
-- Retrieve relevant document passages using semantic search.
-- Ask questions and receive document-grounded answers.
-- Includes Demo Mode and Live AI Mode.
-- Displays PDF source references for retrieved information.
-- Includes automated tests using pytest.
+- Extract and organize document content.
+- Generate text embeddings and store them in ChromaDB.
+- Retrieve relevant information using semantic search.
+- Ask questions about uploaded documents.
+- Demo Mode for document retrieval without using Groq API credits.
+- Live AI Mode for generating answers using a Groq-hosted language model.
+- Display PDF filenames and page references.
+- Automated testing using pytest.
 
-**Technologies:** Python, LangChain, Hugging Face, Sentence Transformers, ChromaDB, Groq, Streamlit, Pytest.
+**Technologies:** Python, Streamlit, LangChain, Hugging Face, Sentence Transformers, ChromaDB, Groq, Pytest.
 
 **Repository:** [AI Document Intelligence](https://github.com/yuvakirang/ai-document-intelligence)
 
-### 2. Face Aging Prediction using Stable Diffusion XL
-- Developed an image-to-image face aging application using a pretrained Stable Diffusion XL model.
-- Implemented age progression for adult age groups: 25, 45, and 65.
-- Integrated the model with a Flask web application.
-- Technologies: Python, PyTorch, Stable Diffusion XL, Hugging Face Diffusers, Flask.
+### 2. Face Aging Prediction Using Stable Diffusion XL
+
+An image-to-image application that generates adult age progression images from an input face using a pretrained Stable Diffusion XL model.
+
+**Key Features**
+- Upload a face image.
+- Generate age progression for ages 25, 45, and 65.
+- Use prompt engineering and negative prompting.
+- Access the application through a Flask web interface.
+
+**Technologies:** Python, PyTorch, Stable Diffusion XL, Hugging Face Diffusers, Flask.
 
 ### 3. ServiceHub – Service Provider Marketplace
-- Developing a full-stack marketplace connecting customers with service providers.
-- Implemented user authentication, service management, and booking workflows.
-- Technologies: MongoDB, Express.js, React.js, Node.js.
+
+A full-stack marketplace application connecting customers with service providers.
+
+**Key Features**
+- Customer and provider authentication.
+- Service creation and management.
+- Browse available services.
+- Create and manage bookings.
+- Update booking statuses.
+
+**Technologies:** MongoDB, Express.js, React.js, Node.js.
 
 ### 4. Recipe Finder
-- Developed a React-based application to search and explore recipes.
-- Technologies: React.js, JavaScript, HTML, CSS.
+
+A React-based application for searching and exploring recipes.
+
+**Key Features**
+- Search for recipes.
+- Display recipe information.
+- Explore different food options.
+
+**Technologies:** React.js, JavaScript, HTML, CSS.
 
 ---
 
-## 🎯 Current Learning Goals
+## Currently Learning
 
-- Building applications powered by Large Language Models.
-- Understanding Retrieval-Augmented Generation.
-- Developing AI agents capable of using tools.
-- Exploring multi-agent systems and workflow automation.
-- Building and deploying practical AI applications.
-
----
-
-## 📊 GitHub Profile
-
-Explore my repositories to see my development work, experiments, and learning progress.
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and Tool Calling
+- Agentic Workflows
+- Data Structures and Algorithms
+- Building and deploying AI applications
 
 ---
 
-## 🤝 Connect With Me
+## Career Interests
 
-- GitHub: https://github.com/yuvakirang
+Interested in opportunities related to:
 
-Open to learning opportunities, collaboration, and entry-level opportunities in Python Development, Generative AI, Agentic AI, and Full-Stack Development.
+- Python Development
+- Backend Development
+- Full-Stack Development
+- Generative AI Development
+
+I am always interested in learning, working on practical projects, and improving my technical skills.
+
+---
+
+## Connect With Me
+
+**GitHub:** [github.com/yuvakirang](https://github.com/yuvakirang)
+
+Open to learning opportunities, collaboration, and entry-level opportunities in Python Development, Generative AI, and Full-Stack Development.
