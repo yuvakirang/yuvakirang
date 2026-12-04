@@ -36,18 +36,34 @@ I enjoy developing applications using Python and modern web technologies, solvin
 
 ## 🚀 Featured Projects
 
-### 1. Face Aging Prediction using Stable Diffusion XL
+### 1. DocuMind AI – AI-Powered Document Intelligence
+
+Developed an AI-powered PDF question-answering application using Retrieval-Augmented Generation (RAG).
+
+- Upload and process multiple PDF documents.
+- Generate semantic embeddings and store them in ChromaDB.
+- Retrieve relevant document passages using semantic search.
+- Ask questions and receive document-grounded answers.
+- Includes Demo Mode and Live AI Mode.
+- Displays PDF source references for retrieved information.
+- Includes automated tests using pytest.
+
+**Technologies:** Python, LangChain, Hugging Face, Sentence Transformers, ChromaDB, Groq, Streamlit, Pytest.
+
+**Repository:** [AI Document Intelligence](https://github.com/yuvakirang/ai-document-intelligence)
+
+### 2. Face Aging Prediction using Stable Diffusion XL
 - Developed an image-to-image face aging application using a pretrained Stable Diffusion XL model.
 - Implemented age progression for adult age groups: 25, 45, and 65.
 - Integrated the model with a Flask web application.
 - Technologies: Python, PyTorch, Stable Diffusion XL, Hugging Face Diffusers, Flask.
 
-### 2. ServiceHub – Service Provider Marketplace
+### 3. ServiceHub – Service Provider Marketplace
 - Developing a full-stack marketplace connecting customers with service providers.
 - Implemented user authentication, service management, and booking workflows.
 - Technologies: MongoDB, Express.js, React.js, Node.js.
 
-### 3. Recipe Finder
+### 4. Recipe Finder
 - Developed a React-based application to search and explore recipes.
 - Technologies: React.js, JavaScript, HTML, CSS.
 
