@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="assets/github-banner.png" alt="Yuva Kiran - Developer Profile Banner" width="100%">
+</p>
+
 # Hi, I'm Yuva Kiran
 
 ### Python Developer | Full-Stack Developer | Generative AI Enthusiast
